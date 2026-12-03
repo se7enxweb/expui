@@ -140,3 +140,5 @@ GNU General Public License v2.0 (or any later version), see
 other contributors, MIT License (`design/standard/lib/jquery/LICENSE-*.txt`).
 
 Issues: https://github.com/se7enxweb/expui/issues
+
+**Official status:** Officially Supported for Exponential 6.
