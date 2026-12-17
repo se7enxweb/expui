@@ -127,7 +127,7 @@ Requirements
 ------------
 
 - Exponential 6 with ezjscore (the kernel's).
-- PHP 7.4 or later (tested up to PHP 8.5).
+- PHP 7.4 or later (tested up to PHP 8.6).
 - Browsers: the evergreen browsers jQuery 4 supports (Chrome, Edge, Firefox,
   Safari, and their mobile versions).
 - Runs under PHP-FPM and persistent-worker servers such as Exponential Velocity.
